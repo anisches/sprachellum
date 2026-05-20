@@ -1,0 +1,22 @@
+{
+  "name": "sprachellum-cli",
+  "version": "1.0.0",
+  "description": "Primitive CLI voice assistant using Gemini Multimodal Live API and Unsloth with Ink UI",
+  "main": "index.tsx",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.tsx"
+  },
+  "dependencies": {
+    "ink": "^4.4.1",
+    "react": "^18.2.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "@types/react": "^18.2.55",
+    "@types/ws": "^8.5.10",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
+}
